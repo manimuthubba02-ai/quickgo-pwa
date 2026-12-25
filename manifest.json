@@ -9,9 +9,9 @@
   "start_url": "/",
   "theme_color": "#f59e0b",
   "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192 512x512",
+    {    
+    "src": "https://manimuthubba02-ai.github.io/quickgo-pwa/icon-192.png",
+    "sizes": "192x192" 
       "type": "image/png"
     }
   ],
