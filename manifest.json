@@ -1,0 +1,27 @@
+{
+  "background_color": "#0f127a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "QuickGo - Dharmapuri Smart Ride",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "QuickGo",
+  "start_url": "/",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "https://quickgo.manimuthubba02.workers.dev/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "/",
+  "description": "Dharmapuri local smart ride booking app"
+}
